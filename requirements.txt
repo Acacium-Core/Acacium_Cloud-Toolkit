@@ -1,0 +1,16 @@
+# Cloud provider SDKs (install based on your target cloud environment):
+# AWS:
+# boto3
+
+# Azure:
+# azure-identity
+# azure-mgmt-compute
+# azure-mgmt-storage
+
+# GCP:
+# google-cloud-storage
+# google-cloud-compute
+
+# Other common dependencies (if needed for more advanced features):
+# requests
+# beautifulsoup4
